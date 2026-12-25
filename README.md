@@ -1,9 +1,9 @@
 ![private-repository-cover](https://github.com/user-attachments/assets/15226dc1-e35f-443c-a718-bef515d6157f)
 
-👋 Hi, My name is Alina.
+👋 Hi, I'm Alina.
 
-I'm a Business Systems Analyst with a passion for technologies 🔭.
+I'm a Business Systems Analyst working at the intersection of technology, business and design.
 
-Currently, I'm also working on a pet project - building a [dashboard](https://dashboard-a-polo505.vercel.app) to visualize various widgets. You can check out the source code [here](https://github.com/a-polo505/dashboard).
+I'm currently building a [personal dashboard](https://dashboard-a-polo505.vercel.app) with a collection of customizable widgets as a side project. You can explore the [source code](https://github.com/a-polo505/dashboard) on GitHub.
 
-Feel free to send me an 📫 [email](mailto:polozhai.alina@hotmail.com) for collaboration, or check out some projects on my [website](https://a-polo505.github.io/alinapolozhai/).
+[Website](https://alinapolozhai.com/) · [Linkedin](https://www.linkedin.com/in/alina-p-5b64b2227/) · [X](https://x.com/a_polo505) · [Email](mailto:hello@alinapolozhai.com)
