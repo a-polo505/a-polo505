@@ -6,4 +6,4 @@ I'm a Business Systems Analyst working at the intersection of technology, busine
 
 I'm currently building a [personal dashboard](https://dashboard-a-polo505.vercel.app) with a collection of customizable widgets as a side project. You can explore the [source code](https://github.com/a-polo505/dashboard) on GitHub.
 
-[Website](https://alinapolozhai.com/) · [Linkedin](https://www.linkedin.com/in/alina-p-5b64b2227/) · [X](https://x.com/a_polo505) · [Email](mailto:hello@alinapolozhai.com)
+[Website](https://alinapolozhai.com/) · [Linkedin](https://www.linkedin.com/in/alina-p-5b64b2227/) · [X](https://x.com/a_polo505) · [Email](mailto:hello@alinapolozhai.com?subject=Hello%2C%20Alina%21)
